@@ -83,7 +83,3 @@ for m in api.group_history(group_id=3, uploader_id=2)["messageList"]:
 ```bash
 python -m unittest discover -s tests
 ```
-
-## 许可证
-
-MIT。本项目与腾讯公司无关，企业微信是腾讯公司的商标。
